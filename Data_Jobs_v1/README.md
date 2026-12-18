@@ -3,10 +3,10 @@
 ![Dashboard Page 1](/Images/Project%201%20Page%201.png)
 
 ## Introduction
-This dashboard was created for **Job Seekers, Job Transitioners, and Job Swappers** to solve a common problem: information about the data job market is often scattered and hard to grasp. Based on a *real-world dataset of the 2024 data science job postings* (including titles, salaries, and locations), this project provides a simple, easy-to-use interface to help explore current trends and competition.
+This dashboard was created for **Job Seekers, Job Transitioners, and Job Swappers** to solve a common problem: information about the data job market is often scattered and hard to grasp. Based on a *real-world dataset of the 2024 data science job postings* (including titles, salaries, and locations), this project provides a simple, easy-to-use interface to help explore current trends and competition. This project was created using data from Luke Barousse's online database of Data Job Market Information.
 
 ## Skills Showcased
-- **Implicit Measures:** Formulated measures to derive key insights and KPIs like `Median Yearly Salary` and `Job Count`
+- **Implicit Measures:** Formulated measures to derive key insights and KPIs like `Median Yearly Salary` and `Job Count`.
 - **Core Charts:** Utilized **Column, Bar, Line,** and **Area Charts** to compare job postings and track trends over time.
 - **KPI Indicators & Tables:** Used **Cards** to display key metrics and **Tables** to provide specific, sortable data.
 - **Dashboard Design:** Designed an intuitive and visually interesting layout that explores both common and uncommon chart types to best convey insights from the dataset.
